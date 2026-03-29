@@ -1,0 +1,15 @@
+[plugin]
+name = "fathom"
+version = "0.1.0"
+description = "Fathom Analytics — privacy-first website analytics"
+author = "Eduardo Stuart"
+
+[config]
+site_id = ""
+# spa = "auto"             # "auto", "history", or "hash" for SPA tracking
+# auto = true              # set false to disable automatic pageview on load
+# canonical = true         # set false to use window.location instead of <link rel=canonical>
+# honor_dnt = false        # set true to respect Do Not Track
+# custom_domain = ""       # custom domain to bypass ad blockers
+# excluded_domains = ""    # comma-separated domains to exclude (e.g. "localhost,staging.example.com")
+# included_domains = ""    # comma-separated domains to include (mutually exclusive with excluded)
